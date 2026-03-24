@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PORTFOLIO — PRESS START</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+<!-- CRT -->
+<div class="crt-scanlines"></div>
+<div class="crt-vignette"></div>
+
+<!-- BOOT FLASH -->
+<div id="boot-flash"></div>
+
+<!-- STARFIELD -->
+<canvas id="starfield"></canvas>
+
+<!-- NEOGEO LINES -->
+<div class="hline" id="hline-top"></div>
+<div class="hline" id="hline-bottom"></div>
+<div id="vline"></div>
+
+<!-- INTRO STAGE -->
+<div id="stage"></div>
+
+<!-- INTRO SCREEN -->
+<div id="intro-screen">
+  <div id="intro-subtitle">— MAX 330 MEGA PRO-GEAR SPEC —</div>
+  <div id="intro-title" class="jitter">PORTFOLIO</div>
+  <div id="press-start" class="blink">PRESS ANY KEY TO START</div>
+</div>
+
+<!-- CORNER LOGO -->
+<div id="corner-logo">[ PORTFOLIO ]</div>
+
+<!-- MENU -->
+<div id="menu-screen">
+  <ul id="menu-list">
+    <li class="menu-item selected" data-index="0" data-target="about"   >ABOUT-ME</li>
+    <li class="menu-item"         data-index="1" data-target="projects">PROJECTS</li>
+    <li class="menu-item"         data-index="2" data-target="career"  >CAREER</li>
+    <li class="menu-item"         data-index="3" data-target="contacts">CONTACTS</li>
+  </ul>
+  <div id="menu-hint">
+    SELECT A SECTION<br>
+    ↑ ↓ TO NAVIGATE<br>
+    ENTER TO OPEN<br><br>
+    X = INSERT COIN
+  </div>
+</div>
+
+<!-- NAV LEGEND -->
+<div id="nav-legend">↑↓ NAVIGATE &nbsp;│&nbsp; ENTER SELECT &nbsp;│&nbsp; ESC BACK</div>
+
+<!-- ════ SECTIONS ════ -->
+<div id="sections-container">
+
+  <!-- ── PROJECTS ── -->
+  <div class="section-panel" id="section-projects">
+    <div class="section-title">PROJECTS<span class="tag" id="projects-count-tag">// 00 ENTRIES</span></div>
+    <div class="projects-tabs" id="projects-tabs" role="tablist" aria-label="Project categories">
+      <button class="project-tab selected" type="button" role="tab" aria-selected="true" data-project-tab="security">SECURITY PROJECTS</button>
+      <button class="project-tab" type="button" role="tab" aria-selected="false" data-project-tab="development">DEVELOPMENT PROJECTS</button>
+      <button class="project-tab" type="button" role="tab" aria-selected="false" data-project-tab="networks">NETWORKS PROJECTS</button>
+    </div>
+    <div class="section-body">
+      <div class="project-grid" id="project-grid"></div><!-- /project-grid -->
+    </div>
+    <div class="back-btn" data-back>◀ BACK TO MENU</div>
+  </div>
+
+  <!-- ── ABOUT ── -->
+  <div class="section-panel" id="section-about">
+    <div class="section-title">ABOUT-ME<span class="tag">// PLAYER ONE</span></div>
+    <div class="section-body">
+      <p>   Younes KHIAT</p><p style="opacity:.5">H0udd1ni</p><p style="opacity:.5"> أبو الحر</p>
+      <p>Speciality ──────── MASTER-1 STUDENT at USDB (Blida-1) 'system informatique et réseaux'</p>
+      <p>Passion    ──────── Cybersecurity & Web Development & Networks</p>
+      <p>Languages  ──────── Arabic / English / French</p>
+      <p>Sports     ──────── 8+ YEARS IN Kempo MMA</p>
+      <br>
+      <p style="opacity: 0.8;">
+        Full stack web developer 'Next.js' 'Express.js' 'Flask' 'Django' 'PostegreSQL' ...<br>
+        Specialised in web applications security & open source intelligence,<br>
+        Passionate about Networks & especially Wireless technologies & networks security.<br>
+        <br>
+      </p>
+      
+    </div>
+    <div class="back-btn" data-back>◀ BACK TO MENU</div>
+  </div>
+
+  <!-- ── CAREER ── -->
+  <div class="section-panel" id="section-career">
+    <div class="section-title">CAREER<span class="tag">// SKILL TREE</span></div>
+    <div class="projects-tabs" id="career-tabs" role="tablist" aria-label="Career categories">
+      <button class="project-tab selected" type="button" role="tab" aria-selected="true" data-career-tab="security">SECURITY</button>
+      <button class="project-tab" type="button" role="tab" aria-selected="false" data-career-tab="development">DEVELOPMENT</button>
+      <button class="project-tab" type="button" role="tab" aria-selected="false" data-career-tab="networks">NETWORKS</button>
+    </div>
+    <div class="section-body">
+      <div class="career-panels" id="career-panels"></div>
+    </div>
+    <div class="back-btn" data-back>◀ BACK TO MENU</div>
+  </div>
+
+  <!-- ── CONTACTS ── -->
+  <div class="section-panel" id="section-contacts">
+    <div class="section-title">CONTACTS<span class="tag">// TRANSMIT</span></div>
+    <div class="section-body">
+      <p class="contact-row"><a class="contact-link" href="mailto:khiatyounes27@gmail.com">khiatyounes27@gmail.com</a></p>
+      <p class="contact-row"><a class="contact-link" href="https://github.com/Younes-khiat" target="_blank" rel="noopener noreferrer">github.com/Younes-khiat</a></p>
+      <p class="contact-row"><a class="contact-link" href="https://www.linkedin.com/in/younes-khiat-23696031a/" target="_blank" rel="noopener noreferrer">linkedin.com/in/younes-khiat-23696031a</a></p>
+      <p class="contact-row"><a class="contact-link" href="tel:+213673728085">+213 673 72 80 85</a></p>
+      <p class="contact-row"><a class="contact-link" href="https://www.facebook.com/younes.khiat.526/" target="_blank" rel="noopener noreferrer">facebook.com/younes.khiat.526</a></p>
+      <p style="opacity:.3">RESPONSE TIME: &lt; 24H // EARTH STANDARD</p>
+    </div>
+    <div class="back-btn" data-back>◀ BACK TO MENU</div>
+  </div>
+
+</div><!-- /sections-container -->
+
+<!-- ── PERSISTENT HUD ── -->
+<div id="boot-header">SNK PRESENTS — © 2026 H0udd1ni arcade-work</div>
+
+<!-- Credits group: hint bubble + display -->
+<div id="credits-group">
+  <div id="credits-hint">PRESS [X] TO ADD COIN</div>
+  <div id="credits-display">CREDITS 03</div>
+</div>
+
+<div id="bottom-left">1 PLAYER ONLY<br>SAVE YOUR WORK</div>
+<div id="insert-coin" class="blink">── INSERT COIN ──</div>
+
+
+<!-- ══════════════════════════════════════════
+     JAVASCRIPT
+     ══════════════════════════════════════════ -->
+<script src="./app.js" defer></script>
+</body>
+</html>

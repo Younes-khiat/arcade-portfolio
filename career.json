@@ -1,0 +1,140 @@
+[
+  {
+    "tab": "security",
+    "intro": "I've started from web applications security & networks security, challenges & machines in rootMe & HackTheBox,I have participated in several CTF competitions, Now i'm expanding my skills in web security and i am trying new categories, i am also looking for professional experience in bug bounty programs & internships and certifications & books .",
+    "links": [
+      {
+        "label": "ROOT-ME PROFILE",
+        "url": "https://www.root-me.org/Houddini?lang=en#b9bb82320c693ba32a9a8ee7dbc921bd"
+      },
+      {
+        "label": "HACK THE BOX PROFILE",
+        "url": "https://app.hackthebox.com/users/2289462"
+      }
+    ],
+    "components": [
+      {
+        "kind": "event",
+        "title": "Apoorv CTF",
+        "description": "ONLINE-CTF from -gogogo- club, 10th place!.",
+        "mainImage": "./APOORV-CTF/Screenshot 2026-03-24 152437.png",
+        "images": [
+          "./APOORV-CTF/5843758767122615363.jpg",
+          "./APOORV-CTF/5863938658077970086.jpg",
+          "./APOORV-CTF/1773364602648.jpg",
+            ""
+        ]
+      },
+      {
+        "kind": "event",
+        "title": "MIDNIGHTFLAG CTF",
+        "description": "ONLINE-CTF from -MIDNIGHTFLAG- club, 14th place!.",
+        "mainImage": "./MIDNIGHTFLAG-CTF/Screenshot 2026-03-24 152314.png",
+        "images": [
+          "./MIDNIGHTFLAG-CTF/5884165140838550830.jpg",
+          "./MIDNIGHTFLAG-CTF/5884165140838551002.jpg",
+          "./MIDNIGHTFLAG-CTF/5884165140838551037.jpg",
+          "./MIDNIGHTFLAG-CTF/736ae203-e159-48be-9bbe-ed318182b8f1.jpg"
+        ]
+      },
+      {
+        "kind": "event",
+        "title": "FENNEC CTF",
+        "description": "ONSITE-CTF from -FTC- club X underrated, 6rd place!.",
+        "mainImage": "./Fennec-CTF/1771199828927.jpg",
+        "images": [
+          "./Fennec-CTF/5816572624866315632.jpg",
+          "./Fennec-CTF/5816572624866315633.jpg",
+          "./Fennec-CTF/5816572624866315634.jpg",
+          "./Fennec-CTF/b23cb403-f0bb-452b-9ac4-d95658176137.jpg"
+        ]
+      },
+        {
+            "kind": "event",
+            "title": "CTF ELDJAZAIR",
+            "description": "ONSITE-CTF from minister of youth & telecommunications in Algeria.",
+            "mainImage": "./CTF-ELDJAZAIR/Screenshot 2026-03-24 153244.png",
+            "images": [
+              "./CTF-ELDJAZAIR/5875237428539803909.jpg",
+              "./CTF-ELDJAZAIR/5877489228353488990.jpg",
+              "./CTF-ELDJAZAIR/794110920865811265.jpg",
+              "./CTF-ELDJAZAIR/5872985628726119183.jpg"
+            ]
+        },
+        {
+            "kind": "event",
+            "title": "ingeHack CTF",
+            "description": "ONSITE-CTF from -ingeniums- club X heaven birds, my 1st ever CTF.",
+            "mainImage": "./IngeHAck-CTF/5898008958596139734.jpg",
+            "images": [
+              "./IngeHAck-CTF/IMG_7221.jpg",
+              "./IngeHAck-CTF/Screen.jpg",
+              "./IngeHAck-CTF/tinywow_IMG_7176_88784176.jpg",
+              "./IngeHAck-CTF/tinywow_IMG_7296_88784103.jpg"
+            ]
+        }
+    ]
+  },
+  {
+    "tab": "development",
+    "intro": "I started my journey on computer science from web development, i learned ReactJs & Next.js & Express.js, now i know django, php and many other stacks, i keep my self updated with the latest technologies.",
+    "links": [
+      {
+        "label": "GITHUB PROFILE",
+        "url": "https://github.com/Younes-khiat"
+      }
+    ],
+    "components": [
+      {
+        "kind": "event",
+        "title": "Algeria 2.0",
+        "description": "Hackathon about agriculture in algeria, we developer a solution for detecting and curing plant diseases in farms, 3rd place!.",
+        "mainImage": "./Algeria-2.0/5857021321189985071.jpg",
+        "images": [
+          "./Algeria-2.0/5857021321189985070.jpg",
+          "./Algeria-2.0/5857021321189985077.jpg",
+          "./Algeria-2.0/587771295_18414743161136669_7204748735887730911_n.jpg",
+          "./Algeria-2.0/IMG_4286.JPEG"
+        ]
+      },
+      {
+        "kind": "event",
+        "title": "Boumerdes Smart City",
+        "description": "Hackathon from -devup- club, we developed a solution for making Boumerdes a touristic state, managing hotels and provide guide for tourists and atract investments in boumerdes city, 3rd place!.",
+        "mainImage": "./BSC/6003421822705583288.jpg",
+        "images": [
+          "./BSC/6003421822705583212.jpg",
+          "./BSC/6003421822705583290.jpg",
+          "./BSC/pc1.webp",
+          "./BSC/pc2.webp"
+        ]
+      },
+      {
+        "kind": "event",
+        "title": "Tatweer",
+        "description": "Hackathon from -MicroClub-, we developed a solution for managing p2p business, grand vendors can manage their stocks, stores and transport with all clients from a single software.",
+        "mainImage": "./Tatweer/5859278429579494835.jpg",
+        "images": [
+          "./Tatweer/5859278429579494828.jpg",
+          "./Tatweer/5859278429579494829.jpg",
+          "./Tatweer/Add_Stock_Transfer_-_LogicMate_-_Google_Chrome_2025_02_08_17_23_12.webp",
+          "./Tatweer/-_LogicMate_-_Google_Chrome_2025_02_08_18_10_04.png"
+        ]
+      }
+    ]
+  },
+  {
+    "tab": "networks",
+    "intro": "My experience in networks started from university & 'system d'information distribué', i did CCNA-1 & DATACOM-HCIA, now i am master-1 student 'system informatique et réseau', i spent a lot of hours inside eNSP & packet tracer, i also deployed the intire infrastructure of CSCC-TOUR-CTF-26.",
+    "links": [],
+    "components": [
+      {
+        "kind": "certificate",
+        "title": "CCNA-1",
+        "description": "Cisco Certified Network Associate - 1, Routing & Switching. ONSITE-EXAM, 2024, practiced with real equipments and simulators.",
+        "mainImage": "./CCNA-1/Screenshot 2026-03-24 170509.png",
+        "images": ["", "", "", ""]
+      }
+    ]
+  }
+]

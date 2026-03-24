@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Shop-Per",
+    "tab": "development",
+    "description": "e-commerce platform for sellers to create and manage their stores.",
+    "tags": ["nextJs", "shadcn/ui", "django", "mongoDB"],
+    "year": "2026",
+    "state": "OPEN SOURCE",
+    "githubLink": "https://github.com/Younes-khiat/shop-per-e-commerce",
+    "demoLink": "",
+    "image": "./shop-per/shop2.png",
+    "icon": "monitor"
+  },
+  {
+    "title": "CSCC-TOUR-CTF-2026",
+    "tab": "security",
+    "description": "The official repo from authors about cscc tour where you can redo the challenges by yourself and read write ups.",
+    "tags": ["CTFD", "Docker", "Deployment", "WEB", "CRYPTO", "FORENSIC", "REVERSE ENGINEERING", "OSINT"],
+    "year": "2026",
+    "state": "OPEN SOURCE",
+    "githubLink": "https://github.com/Younes-khiat/CSCC-TOUR-CTF-26",
+    "demoLink": "",
+    "image": "./CSCC-TOUR-CTF-26/5791952364792122665.jpg",
+    "icon": "circuit"
+  },
+  {
+    "title": "BioScanD",
+    "tab": "development",
+    "description": "Agricultural scanning tool using artificial intelligence to instantly identify plant diseases and provide accurate agronomic recommendations.",
+    "tags": ["nextJs", "ExpressJs", "python", "tensorflow", "mongoDB"],
+    "year": "2025",
+    "state": "OPEN SOURCE",
+    "githubLink": "https://github.com/Younes-khiat/bioScanD",
+    "demoLink": "",
+    "image": "./bioScanD/Screenshot (131).png",
+    "icon": "palette"
+  },
+  {
+    "title": "XMPP CRACKER",
+    "tab": "security",
+    "description": "Tool for brute forcing xmpp authentication passwords with a wordlist (v4).",
+    "tags": ["bash", "tShark", "XMPP"],
+    "year": "2025",
+    "state": "OPEN SOURCE",
+    "githubLink": "https://github.com/Younes-khiat/XMPP-Cracker",
+    "demoLink": "",
+    "image": "./xmpp-cracker/XmppCracker2.jpg",
+    "icon": "coin"
+  },
+  {
+    "title": "false-seismic-alerts-detection",
+    "tab": "development",
+    "description": "A deep learning project that distinguish false seismic alerts that are send by seiscomp software, a dashboard to use this model (he can be integrated into CRAAG servers), PFC project L3.",
+    "tags": ["python", "nextJs", "ExpressJs", "spectrogram", "tensorflow", "mongoDB"],
+    "year": "2025",
+    "state": "OPEN SOURCE",
+    "githubLink": "https://github.com/Younes-khiat/false-seismic-alerts-detection",
+    "demoLink": "",
+    "image": "./false-seismic-alerts-detection/FalseSeismicAlertsDetection2.jpeg",
+    "icon": "shield"
+  },
+  {
+    "title": "dental-clinic-management",
+    "tab": "development",
+    "description": "Web application for managing dental clinics (for specific clinic).",
+    "tags": ["ReactJs", "mongoDB", "ExpressJs", "nodeJs"],
+    "year": "2025",
+    "state": "OPEN SOURCE",
+    "githubLink": "https://github.com/Younes-khiat/dental-clinic-management",
+    "demoLink": "",
+    "image": "./dental-clinic-management/DentalClinic3.jpg",
+    "icon": "circuit"
+  },
+  {
+    "title": "Boumerdes-Smart-City",
+    "tab": "development",
+    "description": "Personal website to show my projects and experience.",
+    "tags": ["nextJs", "shadcn/ui", "Strapi", "SQLite", "Docker"],
+    "year": "2024",
+    "state": "OPEN SOURCE",
+    "githubLink": "https://github.com/Younes-khiat/smart-cit--back-strapi",
+    "demoLink": "",
+    "image": "./Boumerdes-explorer/BoumerdesExplorer1.webp",
+    "icon": "monitor"
+  },
+  {
+    "title": "Packet Tracer Labs",
+    "tab": "networks",
+    "description": "Laboratory exercises for learning network concepts using Cisco Packet Tracer from both CCNA course and university.",
+    "tags": ["VLAN", "STP", "PPP", "Routing", "Cisco", "Packet Tracer", "Networking", "CCNA"],
+    "year": "2026",
+    "state": "OPEN SOURCE",
+    "githubLink": "https://github.com/Younes-khiat/Cisco-Packet-Tracer-Labs",
+    "demoLink": "",
+    "image": "./Packet-Tracer-Labs/Screenshot 2026-03-24 181801.png",
+    "icon": "circuit"
+  },
+  {
+    "title": "eNSP Labs",
+    "tab": "networks",
+    "description": "Laboratory exercises for learning network concepts using Huawei eNSP from both HCNA course and university.",
+    "tags": ["WLAN", "STP", "PPP", "OSPF", "AAA", "ACL", "LACP", "NAT", "HCIA-datacom", "eNSP", "Huawei"],
+    "year": "2026",
+    "state": "OPEN SOURCE",
+    "githubLink": "https://github.com/Younes-khiat/Huawei-DATACOM-HCIA-journey",
+    "demoLink": "",
+    "image": "./eNSP Labs/Screenshot (270).png",
+    "icon": "circuit"
+  },
+  {
+    "title": "Web security challenge 'Inspector-2'",
+    "tab": "security",
+    "description": "A web security challenge about a vulnerable website with XSS DOM based vulnerability in comments, all users shares the same instance, everyone can see other's comments but xdd triggers only for that user, with admin bot simulation.",
+    "tags": ["WEB", "XSS", "DOM-Based", "injection", "Cookies-theft", "CTF", "Author", "Docker", "Deployment"],
+    "year": "2022",
+    "state": "OPEN SOURCE",
+    "githubLink": "https://github.com/Younes-khiat/CSCC-TOUR-CTF-26/tree/main/Web/inspector2",
+    "demoLink": "",
+    "image": "./inspector2/Screenshot 2026-03-24 215751.png",
+    "icon": "shield"
+  }
+]
